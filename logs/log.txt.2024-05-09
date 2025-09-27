@@ -1,0 +1,56 @@
+2024-05-09 20:09:24,423 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:09:46,327 * INFO * com.cars.cars.Controller.UserController * GetMyOrders * User viewing orders
+2024-05-09 20:09:47,470 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:11:04,713 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:11:12,666 * INFO * com.cars.cars.Controller.UserController * AddCar * Admin trying to add a new car
+2024-05-09 20:11:33,593 * INFO * com.cars.cars.Controller.UserController * SaveCar * Admin saved some process about cars
+2024-05-09 20:11:33,624 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:11:49,146 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:12:06,699 * INFO * com.cars.cars.Controller.UserController * BookingCar * Some user trying to rent a car
+2024-05-09 20:12:11,505 * INFO * com.cars.cars.Controller.UserController * AddCar * Admin trying to add a new car
+2024-05-09 20:12:14,512 * INFO * com.cars.cars.Controller.UserController * SaveCar * Admin saved some process about cars
+2024-05-09 20:12:14,539 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:12:23,824 * INFO * com.cars.cars.Controller.UserController * DeleteCar * Admin deleted a car with info  kjhg bmw
+2024-05-09 20:12:23,849 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:12:26,188 * INFO * com.cars.cars.Controller.UserController * UpdateCarInfo * Admin trying to update a car
+2024-05-09 20:13:21,279 * INFO * com.cars.cars.Controller.UserController * SaveCar * Admin saved some process about cars
+2024-05-09 20:13:21,303 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:13:26,143 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:13:28,221 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:13:44,491 * INFO * com.cars.cars.Controller.UserController * BookingCar * Some user trying to rent a car
+2024-05-09 20:14:10,987 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:18:30,378 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:18:32,589 * INFO * com.cars.cars.Controller.UserController * BookingCar * Some user trying to rent a car
+2024-05-09 20:18:54,855 * INFO * com.cars.cars.Controller.UserController * BookingCar * Some user trying to rent a car
+2024-05-09 20:19:02,394 * INFO * com.cars.cars.Controller.UserController * SaveBooking * User rented a car
+2024-05-09 20:19:02,418 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:19:05,220 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:19:17,988 * INFO * com.cars.cars.Controller.UserController * GetMyOrders * User viewing orders
+2024-05-09 20:19:42,901 * INFO * com.cars.cars.Controller.UserController * UpdateBooking * User trying to update booking
+2024-05-09 20:19:52,386 * INFO * com.cars.cars.Controller.UserController * SaveUpdate * User updated booking
+2024-05-09 20:19:52,408 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:19:56,279 * INFO * com.cars.cars.Controller.UserController * GetMyOrders * User viewing orders
+2024-05-09 20:20:00,851 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:20:02,246 * INFO * com.cars.cars.Controller.UserController * GetMyOrders * User viewing orders
+2024-05-09 20:20:05,522 * INFO * com.cars.cars.Controller.UserController * ReturnCar * User returned a car
+2024-05-09 20:20:05,546 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:20:13,148 * INFO * com.cars.cars.Controller.UserController * GetMyOrders * User viewing orders
+2024-05-09 20:20:16,616 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:20:23,252 * INFO * com.cars.cars.Controller.UserController * GetHomeView * Someone in
+2024-05-09 20:20:28,939 * INFO * com.cars.cars.Controller.UserController * GetAllCars * User viewing available cars
+2024-05-09 20:20:30,889 * INFO * com.cars.cars.Controller.UserController * GetHomeView * Someone in
+2024-05-09 20:20:32,156 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:20:37,667 * INFO * com.cars.cars.Controller.UserController * GetAllCustomers * Admin viewing customers
+2024-05-09 20:20:43,120 * INFO * com.cars.cars.Controller.UserController * AddCustomer * Admin trying to add  a new customer
+2024-05-09 20:21:23,474 * INFO * com.cars.cars.Controller.UserController * SaveCustomer * Admin saved some process about customers
+2024-05-09 20:21:23,501 * INFO * com.cars.cars.Controller.UserController * GetAllCustomers * Admin viewing customers
+2024-05-09 20:21:26,906 * INFO * com.cars.cars.Controller.UserController * DeleteCustomer * Admin deleted a customer
+2024-05-09 20:21:26,920 * INFO * com.cars.cars.Controller.UserController * GetAllCustomers * Admin viewing customers
+2024-05-09 20:21:29,036 * INFO * com.cars.cars.Controller.UserController * AddCustomer * Admin trying to add  a new customer
+2024-05-09 20:21:32,225 * INFO * com.cars.cars.Controller.UserController * GetAllCustomers * Admin viewing customers
+2024-05-09 20:27:33,482 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:27:34,766 * INFO * com.cars.cars.Controller.UserController * GetAllCustomers * Admin viewing customers
+2024-05-09 20:27:35,454 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:27:36,132 * INFO * com.cars.cars.Controller.UserController * GetAllCustomers * Admin viewing customers
+2024-05-09 20:27:36,752 * INFO * com.cars.cars.Controller.UserController * GetAllCarsForAdmin * Admin viewing cars
+2024-05-09 20:27:37,250 * INFO * com.cars.cars.Controller.UserController * GetAllCustomers * Admin viewing customers
